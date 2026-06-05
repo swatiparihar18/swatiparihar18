@@ -21,9 +21,9 @@
 
 ```yaml
 name:       Swati Parihar
-role:       Cloud Engineer Intern | DevOps Intern | AWS Intern
+role:       Devops Engineer | CLoud Engineer | AWS Engineer
 location:   Alwar, Rajasthan, India
-education:  B.Sc. Computer Science @ MITRC (2023–2027)
+education:  B.Tech. Computer Science @ MITRC (2023–2027)
 
 focus:
   - Cloud Infrastructure on AWS
@@ -36,8 +36,21 @@ currently_learning:
   - Terraform (IaC)
   - Advanced Kubernetes
 
-fun_fact: "I turn coffee into cloud architectures ☁️"
 ```
+
+---
+
+## 💼 Experience
+
+### 🏢 DevOps Intern — [Success Ladder Technology](https://github.com/swatiparihar18)
+📍 Moti Dungri, Alwar, Rajasthan &nbsp;|&nbsp; 🗓️ Current
+
+- 🚀 Working on cloud infrastructure deployment and DevOps automation workflows
+- 🐳 Hands-on with containerization, CI/CD pipelines, and Linux server management
+- ☁️ Applying AWS services in real-world production environments
+- 🔧 Collaborating on DevOps best practices including version control and deployment strategies
+
+`AWS` `Docker` `CI/CD` `Linux` `GitHub Actions` `Git` `GitHub` `GitHub Action` `Jenkins` `Kubernetes`
 
 ---
 
