@@ -132,8 +132,8 @@ currently_learning:
 | Certification | Provider |
 |---|---|
 | ☁️ Cloud & DevOps Training | SkillsOccean |
-| 🌐 MERN Stack Development Training | SkillsOccean |
-| ☕ Java Full Stack Development Training | Upflairs |
+| 🌐 Aws Educate Getting Started with Storage |
+|    Aws Educate Introduction to Cloud 101 |
 
 ---
 
