@@ -120,30 +120,8 @@ currently_learning:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=swatiparihar18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swatiparihar18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" height="165"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=swatiparihar18&theme=tokyonight&hide_border=true&background=0d1117&stroke=38bdf8&ring=38bdf8&fire=ff6b35&currStreakLabel=38bdf8" width="500"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=swatiparihar18&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Swati's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=swatiparihar18&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ff6b35)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
