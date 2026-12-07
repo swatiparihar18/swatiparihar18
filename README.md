@@ -21,7 +21,7 @@
 
 ```yaml
 name:       Swati Parihar
-role:       Devops Engineer | CLoud Engineer | AWS Engineer
+role:       DevOps Engineer | Cloud Engineer | AWS Engineer
 location:   Alwar, Rajasthan, India
 education:  B.Tech. Computer Science @ MITRC (2023–2027)
 
@@ -42,21 +42,25 @@ currently_learning:
 
 ## 💼 Experience
 
-### 🏢 DevOps Intern — [Success Ladder Technology](https://github.com/swatiparihar18)
-📍 Moti Dungri, Alwar, Rajasthan &nbsp;|&nbsp; 🗓️ Current
+### 🏢 DevOps Engineer Intern — Success Ladder Technologies Pvt. Ltd.
+📍 Alwar, Rajasthan &nbsp;|&nbsp; 🗓️ May 2026 – Present
 
-- 🚀 Working on cloud infrastructure deployment and DevOps automation workflows
-- 🐳 Hands-on with containerization, CI/CD pipelines, and Linux server management
-- ☁️ Applying AWS services in real-world production environments
-- 🔧 Collaborating on DevOps best practices including version control and deployment strategies
+- ☁️ Manage and monitor production Linux VMs on **Microsoft Azure**: sizing, network security groups, backups and cost reviews
+- 🔄 Set up a **self-hosted GitHub Actions runner** and push-to-deploy pipelines using **OIDC**; maintain **Jenkins** jobs
+- 🌐 Manage **Cloudflare** DNS, Pages custom domains and Workers Builds; migrate sites and domains between accounts
+- 🚀 Run Node.js / Next.js apps with **PM2** behind **Nginx**, and host WordPress sites on Linux
+- 🚨 Diagnosed a production outage caused by memory exhaustion; restored service and added swap + auto-restart
+- 🛡️ Hardened SSH access and set up **fail2ban**
 
-`AWS` `Docker` `CI/CD` `Linux` `GitHub Actions` `Git` `GitHub` `GitHub Action` `Jenkins` `Kubernetes`
+`Azure` `Cloudflare` `GitHub Actions` `Jenkins` `Linux` `Nginx` `PM2` `Docker`
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
 ### ☁️ Cloud & DevOps
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -91,39 +95,14 @@ currently_learning:
 
 ## 🚀 Featured Projects
 
-### 🛒 [CloudCart – MERN E-Commerce App](https://github.com/swatiparihar18/CloudCart)
-> Full-stack containerized e-commerce platform deployed on AWS
-
-- 🐳 Dockerized MERN stack with **Docker Compose** for multi-container orchestration
-- ⚙️ **CI/CD pipeline** via GitHub Actions — automated build, test & deploy
-- 🌐 Deployed on **AWS EC2** with **Nginx** reverse proxy
-- 🔐 Secure environment variable management & backend configuration
-
-`Docker` `Docker Compose` `GitHub Actions` `AWS EC2` `Nginx` `MongoDB` `Node.js` `React`
-
----
-
-### 🖥️ [AWS EC2 Web Server Deployment](https://github.com/swatiparihar18)
-> Production-grade Linux web server on AWS with full security hardening
-
-- 🔒 **IAM roles + Security Groups** with least-privilege access model
-- 🔑 SSH key-pair authentication & inbound/outbound traffic control
-- 📊 **CloudWatch** monitoring with CPU & memory threshold alerts
-- ⚡ Apache/Nginx configured via Bash scripts on Ubuntu Linux
-
-`AWS EC2` `IAM` `CloudWatch` `Nginx` `Linux` `Bash` `Security Groups`
-
----
-
-### 🔍 [AI-Based Digital Evidence Detection Platform](https://evi-auth.vercel.app/)
-> Secure platform for digital evidence authenticity verification using AI
-
-- 🤖 Integrated **AI-powered deepfake detection** modules
-- 🚢 Containerized backend services with **Docker**
-- 🔄 DevOps workflows: Git versioning, build management, deployment automation
-- 🛡️ Secure file handling, validation & backend API design
-
-`Docker` `GitHub Workflows` `Node.js` `AI/ML Integration` `REST API`
+| Project | What it is | Stack |
+|---|---|---|
+| 🚀 **[DeployHub](https://github.com/swati165/deployhub)** · [design doc](https://github.com/swatiparihar18/DeployHub) | PaaS-style deployment platform (MVP): connect GitHub projects, trigger deployments, view logs. Durable PostgreSQL job queue with a retrying worker; Kubernetes manifests in progress | React · Express · PostgreSQL · Docker · Caddy · Kubernetes |
+| 🛒 **[CloudCart](https://github.com/swatiparihar18/CloudCart)** | Full-stack e-commerce app run as a multi-container stack on AWS EC2, with a **GitHub Actions CI** pipeline that builds and smoke-tests the whole stack | React · Node.js · MySQL · Docker Compose · Nginx · GitHub Actions |
+| 🔄 **[TaskFlow CI/CD](https://github.com/swatiparihar18/taskflow-ci-cd)** | Node.js/Express app with a GitHub Actions pipeline, Dockerized and deployed on AWS EC2 | Node.js · Docker · GitHub Actions · AWS EC2 |
+| 🐳 **[2-Tier Flask App](https://github.com/swatiparihar18/2-tier-Flask-app)** | Flask + MySQL app with Docker Compose, a Jenkins pipeline and Kubernetes/EKS manifests | Flask · MySQL · Docker · Jenkins · Kubernetes |
+| 🔍 **[Evi-Auth](https://evi-auth.vercel.app/)** | AI digital-evidence authentication platform (group project, DevOps contributor): Docker + CI/CD | Node.js · Docker · GitHub Actions · Vercel |
+| 🌐 **[Portfolio](https://swatiparihar18.github.io/SwatiParihar_Portfolio/)** | Personal portfolio on GitHub Pages | HTML · CSS · JavaScript |
 
 ---
 
